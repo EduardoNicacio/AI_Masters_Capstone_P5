@@ -1,0 +1,503 @@
+sample_id,model,strategy,prompt_id,tale_title,seed,prompt_n_tokens,prompt,continuation,full_text,new_tokens,repeated_trigram_ratio,distinct_token_ratio,longest_shared_word_sequence
+S01,base,greedy,P1,THE TWELVE DANCING PRINCESSES,1010,25,There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to," sleep, they were all asleep.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+","There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to sleep, they were all asleep.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+",120,0.9322033898305084,0.06666666666666667,3
+S02,finetuned,greedy,P1,THE TWELVE DANCING PRINCESSES,1010,25,There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to," bed they found a little room full of gold, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table,","There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to bed they found a little room full of gold, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table, and a little table,",120,0.8813559322033898,0.1,3
+S03,base,top_p_0.7,P1,THE TWELVE DANCING PRINCESSES,1011,25,There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to," sleep they were the king of the land and the king of the land.
+
+
+
+The king of the land was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to sleep they were the king of the land.
+The king of the land was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to sleep they were the king of the land.
+The king of the land was a king who had twelve beautiful daughters. They slept in twelve beds all in one room","There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to sleep they were the king of the land and the king of the land.
+
+
+
+The king of the land was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to sleep they were the king of the land.
+The king of the land was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to sleep they were the king of the land.
+The king of the land was a king who had twelve beautiful daughters. They slept in twelve beds all in one room",120,0.635593220338983,0.24166666666666667,6
+S04,finetuned,top_p_0.7,P1,THE TWELVE DANCING PRINCESSES,1011,25,There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to," sleep they came out and said: ‘See, and see, the beautiful sisters are all very beautiful, and it is a beautiful day.’ And the princess sat down to the king’s court, and said: ‘Dear queen, I will soon be king.’ The king did not wish to take a moment to ask the princess to be queen, but said: ‘No,’ said the princess: ‘I will go and see what the beautiful sisters are all about.’ ‘Yes,’ said the princess: ‘what","There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to sleep they came out and said: ‘See, and see, the beautiful sisters are all very beautiful, and it is a beautiful day.’ And the princess sat down to the king’s court, and said: ‘Dear queen, I will soon be king.’ The king did not wish to take a moment to ask the princess to be queen, but said: ‘No,’ said the princess: ‘I will go and see what the beautiful sisters are all about.’ ‘Yes,’ said the princess: ‘what",120,0.15254237288135594,0.45,6
+S05,base,top_p_1.0,P1,THE TWELVE DANCING PRINCESSES,1012,25,There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to," the door, my mother and my father found me, to my eye, and there they stood and cried. The King tried to have him marry me, but I didn't want to wed him. It was said that the princes of the so-called Reformed Protestants started talking about their religion by saying: 'We are a descendant of the Reformed Protestants, and there is a single generation here. They came from St. Thomas's.""
+The Reverend Francis Frederick L. Dickson, who led the attack on the Cincinnati police at the time, was accompanied by a white trooper. After the","There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to the door, my mother and my father found me, to my eye, and there they stood and cried. The King tried to have him marry me, but I didn't want to wed him. It was said that the princes of the so-called Reformed Protestants started talking about their religion by saying: 'We are a descendant of the Reformed Protestants, and there is a single generation here. They came from St. Thomas's.""
+The Reverend Francis Frederick L. Dickson, who led the attack on the Cincinnati police at the time, was accompanied by a white trooper. After the",120,0.01694915254237288,0.7,3
+S06,finetuned,top_p_1.0,P1,THE TWELVE DANCING PRINCESSES,1012,25,There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to," the door, there was a great parson. One of them came and said: ‘We are going to make great use of the window; give us a house; we will go into the kitchen; and let the bird that we like eat and drink enjoy it fall upon us.’ ‘Give me a tailor;’ said the king, ‘are you a tailor?’ ‘Not,’ said the man, ‘my tailor is my tailor; he has two beautiful daughters; one at once with a dove, one at once with a steak;","There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to the door, there was a great parson. One of them came and said: ‘We are going to make great use of the window; give us a house; we will go into the kitchen; and let the bird that we like eat and drink enjoy it fall upon us.’ ‘Give me a tailor;’ said the king, ‘are you a tailor?’ ‘Not,’ said the man, ‘my tailor is my tailor; he has two beautiful daughters; one at once with a dove, one at once with a steak;",120,0.06779661016949153,0.5833333333333334,6
+S07,base,top_k_50,P1,THE TWELVE DANCING PRINCESSES,1013,25,There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to," see the royal palace of Kolkata they came to one room and said: 'In these sleeping cities the king had three children and this was about three or four. And one of the children took one and said: 'Well, if that be is not certain, you can't see it; even if that is not enough you cannot get the information on it.'
+""And the king answered, 'That is not wrong. If only he could see it, then he could get the information on it.' These two men had seven girls and these four princes had seven sons. Now it was","There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to see the royal palace of Kolkata they came to one room and said: 'In these sleeping cities the king had three children and this was about three or four. And one of the children took one and said: 'Well, if that be is not certain, you can't see it; even if that is not enough you cannot get the information on it.'
+""And the king answered, 'That is not wrong. If only he could see it, then he could get the information on it.' These two men had seven girls and these four princes had seven sons. Now it was",120,0.05084745762711865,0.6,4
+S08,finetuned,top_k_50,P1,THE TWELVE DANCING PRINCESSES,1013,25,There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to," bed they heard footsteps against this, and then came to one room and said: ‘We must get the king’s daughter but she had a son, who was a very good one.’ Then he took her, and said: ‘The king is the second youngest son; I have two daughters, one good and one bad for herself; but if you are to be honest, you must be clever with your wife’s, and have had your own ways of raising her in a respectable manner, I may ask you a few words: but you must be willing to","There was a king who had twelve beautiful daughters. They slept in twelve beds all in one room; and when they went to bed they heard footsteps against this, and then came to one room and said: ‘We must get the king’s daughter but she had a son, who was a very good one.’ Then he took her, and said: ‘The king is the second youngest son; I have two daughters, one good and one bad for herself; but if you are to be honest, you must be clever with your wife’s, and have had your own ways of raising her in a respectable manner, I may ask you a few words: but you must be willing to",120,0.0423728813559322,0.6083333333333333,5
+S09,base,greedy,P2,SNOW-WHITE AND ROSE-RED,1020,25,There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose, trees and a small garden. The garden was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house,There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose trees and a small garden. The garden was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house was a small garden where the house,120,0.8813559322033898,0.09166666666666666,4
+S10,finetuned,greedy,P2,SNOW-WHITE AND ROSE-RED,1020,25,There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose,"-doves, one of which was a little larger than the other, and one of which was a little larger than the other. The other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little","There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose-doves, one of which was a little larger than the other, and one of which was a little larger than the other. The other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little cottage, and the other was a little",120,0.7711864406779662,0.15,4
+S11,base,top_p_0.7,P2,SNOW-WHITE AND ROSE-RED,1021,25,There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose," trees.
+
+The cottage was named after a woman who lived in the cottage. It was named after a woman who lived in the cottage.
+In the cottage, the woman's husband, the widow's husband, the widow's father, the wife's husband, the wife's husband, the wife's father, the wife's husband, the wife's father, the wife's husband, the wife's father, the wife's father, the wife's father, the wife's father, the wife's father, the wife's father, the wife's father, the wife's father, the","There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose trees.
+
+The cottage was named after a woman who lived in the cottage. It was named after a woman who lived in the cottage.
+In the cottage, the woman's husband, the widow's husband, the widow's father, the wife's husband, the wife's husband, the wife's father, the wife's husband, the wife's father, the wife's husband, the wife's father, the wife's father, the wife's father, the wife's father, the wife's father, the wife's father, the wife's father, the wife's father, the",120,0.6694915254237288,0.18333333333333332,4
+S12,finetuned,top_p_0.7,P2,SNOW-WHITE AND ROSE-RED,1021,25,There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose,"-tree branches, and the branches were cut into four rings: the one from the side was a gold leaf. The other was a golden flower, and the other from the bottom was a white flower. The third was a beautiful golden flower, and the fourth was a golden flower. The fifth was a golden flower. The sixth was a golden flower.","There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose-tree branches, and the branches were cut into four rings: the one from the side was a gold leaf. The other was a golden flower, and the other from the bottom was a white flower. The third was a beautiful golden flower, and the fourth was a golden flower. The fifth was a golden flower. The sixth was a golden flower.",71,0.2028985507246377,0.43661971830985913,4
+S13,base,top_p_1.0,P2,SNOW-WHITE AND ROSE-RED,1022,25,There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose," trees and a fence, and our modern tree tops, a pinkish hollowed stone tree, and a golden leaf that touched and touched about human nature. In the cottage were nine children. The total, of about three hundred, stood at about 11 inches of height. The post was so large that there was no way for visitors to keep it low. When the temperature rose from 91 degrees Fahrenheit the day before on any of the grounds we fell at or around 30 degrees.
+The features of the house contrasted very beautifully to that of the original tree. An amount of pylons with papal","There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose trees and a fence, and our modern tree tops, a pinkish hollowed stone tree, and a golden leaf that touched and touched about human nature. In the cottage were nine children. The total, of about three hundred, stood at about 11 inches of height. The post was so large that there was no way for visitors to keep it low. When the temperature rose from 91 degrees Fahrenheit the day before on any of the grounds we fell at or around 30 degrees.
+The features of the house contrasted very beautifully to that of the original tree. An amount of pylons with papal",120,0.0,0.7,5
+S14,finetuned,top_p_1.0,P2,SNOW-WHITE AND ROSE-RED,1022,25,There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose,"-doves which were so large that they only allowed a single light in each direction, and, as always, no one could see the whole house. Next morning the poor woman sat herself down with the golden door of the cottage, and when she was awake, she said: ‘I cannot see how your finger hangs up over the tree,’ and got her up and pushed the door shut. After a while she noticed a whole heap of moss lying there. There was no daylight in this house, and only in the winter when the king heard of the pheasant getting up and","There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose-doves which were so large that they only allowed a single light in each direction, and, as always, no one could see the whole house. Next morning the poor woman sat herself down with the golden door of the cottage, and when she was awake, she said: ‘I cannot see how your finger hangs up over the tree,’ and got her up and pushed the door shut. After a while she noticed a whole heap of moss lying there. There was no daylight in this house, and only in the winter when the king heard of the pheasant getting up and",120,0.0,0.675,4
+S15,base,top_k_50,P2,SNOW-WHITE AND ROSE-RED,1023,25,There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose," blossoms and the rest had branches. The only thing I could see there was a white-clad girl sitting on the couch beside her. I could only picture that, too, when I saw the baby there a little as she was going away. It seemed very obvious to me that her face was as bright as a smile.
+
+
+
+I must be wrong on this one. The father's house at the right was already in condition for me to have an appointment. The daughter's father never paid a fee, for that reason, until now. I could not think of any time he","There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose blossoms and the rest had branches. The only thing I could see there was a white-clad girl sitting on the couch beside her. I could only picture that, too, when I saw the baby there a little as she was going away. It seemed very obvious to me that her face was as bright as a smile.
+
+
+
+I must be wrong on this one. The father's house at the right was already in condition for me to have an appointment. The daughter's father never paid a fee, for that reason, until now. I could not think of any time he",120,0.01694915254237288,0.6583333333333333,4
+S16,finetuned,top_k_50,P2,SNOW-WHITE AND ROSE-RED,1023,25,There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose," blossoms and three roses and half-a-cupful of roses. She sat herself down and gazed by the garden, before turning round round and looking all over, and seeing the tree to the middle of a large garden with a large spruce tree. The old woman answered that her husband had been at war with him, and said: ‘To be rid of such a great old man, who is so much bigger than he was; and now what is worse to be saved than to be a man who is taller than a princess.’ ‘Oh!’ said he","There was once a poor widow who lived in a lonely cottage. In front of the cottage was a garden wherein stood two rose blossoms and three roses and half-a-cupful of roses. She sat herself down and gazed by the garden, before turning round round and looking all over, and seeing the tree to the middle of a large garden with a large spruce tree. The old woman answered that her husband had been at war with him, and said: ‘To be rid of such a great old man, who is so much bigger than he was; and now what is worse to be saved than to be a man who is taller than a princess.’ ‘Oh!’ said he",120,0.0,0.6416666666666667,4
+S17,base,greedy,P3,2. HOW CHANTICLEER AND PARTLET WENT TO VISIT MR KORBES,1030,25,"Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage",", and the carriage was built in the same manner as the carriage.
+
+
+
+
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the","Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage, and the carriage was built in the same manner as the carriage.
+
+
+
+
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the carriage.
+The carriage was built in the same manner as the",120,0.8389830508474576,0.10833333333333334,4
+S18,finetuned,greedy,P3,2. HOW CHANTICLEER AND PARTLET WENT TO VISIT MR KORBES,1030,25,"Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage",", and rode on till the morning when the king’s son was gone. The king’s son was very much a peasant, and had a great wealth of gold, and was very much a peasant. But the king’s son was very much a peasant, and had a great wealth of gold, and was very much a peasant. And when he came to the king’s palace, he said, ‘I will give you a little piece of bread, and I will give you a little piece of bread, and I will give you a little piece of bread","Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage, and rode on till the morning when the king’s son was gone. The king’s son was very much a peasant, and had a great wealth of gold, and was very much a peasant. But the king’s son was very much a peasant, and had a great wealth of gold, and was very much a peasant. And when he came to the king’s palace, he said, ‘I will give you a little piece of bread, and I will give you a little piece of bread, and I will give you a little piece of bread",120,0.4406779661016949,0.35833333333333334,6
+S19,base,top_p_0.7,P3,2. HOW CHANTICLEER AND PARTLET WENT TO VISIT MR KORBES,1031,25,"Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage",", and finally it was completed.
+
+
+In the middle of the night, Chanticleer and Partlet brought a lantern and the fire to a house. The fire broke out and they went to the house and found it burning, and the fire was extinguished.
+Chanticleer was not very far from home, but a few days later, Chanticleer took to the house of the couple. Chanticleer was to visit a young boy in the morning, and he was to attend a very important dinner.
+Chanticleer and Partlet had already spent","Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage, and finally it was completed.
+
+
+In the middle of the night, Chanticleer and Partlet brought a lantern and the fire to a house. The fire broke out and they went to the house and found it burning, and the fire was extinguished.
+Chanticleer was not very far from home, but a few days later, Chanticleer took to the house of the couple. Chanticleer was to visit a young boy in the morning, and he was to attend a very important dinner.
+Chanticleer and Partlet had already spent",120,0.13559322033898305,0.475,5
+S20,finetuned,top_p_0.7,P3,2. HOW CHANTICLEER AND PARTLET WENT TO VISIT MR KORBES,1031,25,"Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage",", and rode it on the great white-mountain. ‘There,’ said the tailor, ‘I am quite glad that you have come.’ ‘I know that,’ said the tailor, ‘I am the lord and master of all things, and that I will never be a king again.’ ‘I will have no doubt to wait till you come,’ said the tailor, ‘and take care to marry you, and to have a child.’ ‘Now,’ said the tailor, ‘it","Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage, and rode it on the great white-mountain. ‘There,’ said the tailor, ‘I am quite glad that you have come.’ ‘I know that,’ said the tailor, ‘I am the lord and master of all things, and that I will never be a king again.’ ‘I will have no doubt to wait till you come,’ said the tailor, ‘and take care to marry you, and to have a child.’ ‘Now,’ said the tailor, ‘it",120,0.2627118644067797,0.43333333333333335,4
+S21,base,top_p_1.0,P3,2. HOW CHANTICLEER AND PARTLET WENT TO VISIT MR KORBES,1032,25,"Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage","! When he was 12, he ordered his niece Lucy from Chanticleer, and told her that she was going to ride out. Her sisters told her to ride, but Chanticleer and Lucy got along unwell and quietly became friends. Lucy was younger, two stepbrothers and married again, however, so she was never far away from Chanticleer's house.
+On a mission, Chanticleer and Lucy and the Boyfriend fled to New Orleans, where Chanticleer had for the last decade used his old water spoons for a ride in a","Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage! When he was 12, he ordered his niece Lucy from Chanticleer, and told her that she was going to ride out. Her sisters told her to ride, but Chanticleer and Lucy got along unwell and quietly became friends. Lucy was younger, two stepbrothers and married again, however, so she was never far away from Chanticleer's house.
+On a mission, Chanticleer and Lucy and the Boyfriend fled to New Orleans, where Chanticleer had for the last decade used his old water spoons for a ride in a",120,0.09322033898305085,0.5833333333333334,4
+S22,finetuned,top_p_1.0,P3,2. HOW CHANTICLEER AND PARTLET WENT TO VISIT MR KORBES,1032,25,"Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage",", a modest cottage, a large garden, a small tan dress, and a cottage. But one day, when he had finished his master’s hatchet, the others called out, ‘Whither! How wide are you?’ and the younger brother cried, ‘Good day, brother!’ Then he rode home to his mother and the room, and cried: ‘Whither! How wide are you?’ ‘Whither!’ said he; ‘Whither!’ said the old brother; ‘Whither!�","Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage, a modest cottage, a large garden, a small tan dress, and a cottage. But one day, when he had finished his master’s hatchet, the others called out, ‘Whither! How wide are you?’ and the younger brother cried, ‘Good day, brother!’ Then he rode home to his mother and the room, and cried: ‘Whither! How wide are you?’ ‘Whither!’ said he; ‘Whither!’ said the old brother; ‘Whither!�",120,0.22033898305084745,0.44166666666666665,5
+S23,base,top_k_50,P3,2. HOW CHANTICLEER AND PARTLET WENT TO VISIT MR KORBES,1033,25,"Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage"," with the carriage that was seen upon it.
+Chanticleer
+Chanticleer was first made of iron, which had been used for heating the carriage with a stone in the middle; it has since been used for heating the carriage with stone in the middle. As a proof of this, it was made with the handle of the carriage by a great fan. The carriage had four wheels, three wheels, two, and one at one point. By placing the carriage close to the carriage, the carriage would open so that it could move easily on the road with its wheels and speed.","Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage with the carriage that was seen upon it.
+Chanticleer
+Chanticleer was first made of iron, which had been used for heating the carriage with a stone in the middle; it has since been used for heating the carriage with stone in the middle. As a proof of this, it was made with the handle of the carriage by a great fan. The carriage had four wheels, three wheels, two, and one at one point. By placing the carriage close to the carriage, the carriage would open so that it could move easily on the road with its wheels and speed.",120,0.0847457627118644,0.5166666666666667,3
+S24,finetuned,top_k_50,P3,2. HOW CHANTICLEER AND PARTLET WENT TO VISIT MR KORBES,1033,25,"Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage",", which was built for him upon a tree. Underneath, he found a large boat, so that he could sail on till the night came, and when he was at night going with this, he sprang up out, and told himself that the ferry was in need of help, and that he was going to need a way out without waiting until daylight. ‘I will,’ cried the servant, ‘go and fetch me! I am bound to the tower and I shall take away my clothes; but what is your business as an oxen for?’ ‘O","Another day, Chanticleer and Partlet wished to ride out together; so Chanticleer built a handsome carriage, which was built for him upon a tree. Underneath, he found a large boat, so that he could sail on till the night came, and when he was at night going with this, he sprang up out, and told himself that the ferry was in need of help, and that he was going to need a way out without waiting until daylight. ‘I will,’ cried the servant, ‘go and fetch me! I am bound to the tower and I shall take away my clothes; but what is your business as an oxen for?’ ‘O",120,0.0,0.6666666666666666,4
+S25,base,greedy,P4,FUNDEVOGEL,1040,25,"There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming",".
+
+""I heard a sound of a scream, and I saw a man, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the","There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming.
+
+""I heard a sound of a scream, and I saw a man, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the ground, and he was standing on the",120,0.788135593220339,0.16666666666666666,4
+S26,finetuned,greedy,P4,FUNDEVOGEL,1040,25,"There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming",". ‘What a great noise!’ said the man, ‘and I am afraid that the noise will be heard.’ ‘What a great noise!’ said the man, ‘and I am afraid that the noise will be heard.’ ‘What a great noise!’ said the man, ‘and I am afraid that the noise will be heard.’ ‘What a great noise!’ said the man, ‘and I am afraid that the noise will be heard.’ ‘What a great noise!","There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming. ‘What a great noise!’ said the man, ‘and I am afraid that the noise will be heard.’ ‘What a great noise!’ said the man, ‘and I am afraid that the noise will be heard.’ ‘What a great noise!’ said the man, ‘and I am afraid that the noise will be heard.’ ‘What a great noise!’ said the man, ‘and I am afraid that the noise will be heard.’ ‘What a great noise!",120,0.7542372881355932,0.18333333333333332,3
+S27,base,top_p_0.7,P4,FUNDEVOGEL,1041,25,"There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming",". He looked at the ground, and saw the dead tree growing out of the trees.
+
+
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+","There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming. He looked at the ground, and saw the dead tree growing out of the trees.
+
+
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+※
+",120,0.8050847457627118,0.15,4
+S28,finetuned,top_p_0.7,P4,FUNDEVOGEL,1041,25,"There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming",". He called out, ‘What a fool!’ ‘What a fool!’ said the old man, ‘I am so tired!’ ‘I cannot run away,’ said the old man, ‘but you must try it yourself!’ ‘If you can, I will put you in the hole!’ ‘What a fool!’ said the old man, ‘it must be a trick!’ ‘I will try it yourself!’ said the old man, ‘I will try it","There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming. He called out, ‘What a fool!’ ‘What a fool!’ said the old man, ‘I am so tired!’ ‘I cannot run away,’ said the old man, ‘but you must try it yourself!’ ‘If you can, I will put you in the hole!’ ‘What a fool!’ said the old man, ‘it must be a trick!’ ‘I will try it yourself!’ said the old man, ‘I will try it",120,0.4745762711864407,0.3333333333333333,4
+S29,base,top_p_1.0,P4,FUNDEVOGEL,1042,25,"There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming",", and he quickly came into the forest. Then I heard him throw stones, and I said to him, 'My dear sister, if I can, I will take you to work for me.' In the morning, he saw that he was looking for the cheap carriage. He told me the old one would arrive, and went out, knowing that he had been caught.
+
+
+
+
+I met him, and saw that I was in a position to leave, and I had a knife and two feet, and then he went, and saw that he had a broken ringer, and","There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming, and he quickly came into the forest. Then I heard him throw stones, and I said to him, 'My dear sister, if I can, I will take you to work for me.' In the morning, he saw that he was looking for the cheap carriage. He told me the old one would arrive, and went out, knowing that he had been caught.
+
+
+
+
+I met him, and saw that I was in a position to leave, and I had a knife and two feet, and then he went, and saw that he had a broken ringer, and",120,0.059322033898305086,0.5333333333333333,4
+S30,finetuned,top_p_1.0,P4,FUNDEVOGEL,1042,25,"There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming",", and as the water ran out, he saw a dove in the thicket who fell down like flames, and was unable to make it to the same spot. But as the huntsman put out his arms, and ran in, he saw two angels pass by, and then the one in his arms jumped into the water, and was all over him. Then the angels followed him, and now they cut him, and so forth they threw his neck down; and the dove, with a knife, sprang to his feet and cut him, and killed him. However the fisherman was still dead,","There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming, and as the water ran out, he saw a dove in the thicket who fell down like flames, and was unable to make it to the same spot. But as the huntsman put out his arms, and ran in, he saw two angels pass by, and then the one in his arms jumped into the water, and was all over him. Then the angels followed him, and now they cut him, and so forth they threw his neck down; and the dove, with a knife, sprang to his feet and cut him, and killed him. However the fisherman was still dead,",120,0.0423728813559322,0.525,4
+S31,base,top_k_50,P4,FUNDEVOGEL,1043,25,"There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming"," of 'We're not here'. He immediately turned around, and it was the first time he heard that he had seen this sound in his entire life. But the moment before the sound was heard he was shocked because he remembered the words he had heard before, and the words that he had heard. What happened? But now I had to go into this forest to look for something. I think you can't tell me why, but I can tell you that was not the case. A couple of years ago, I had found a forest that had some sort of hidden tree. This tree had a","There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming of 'We're not here'. He immediately turned around, and it was the first time he heard that he had seen this sound in his entire life. But the moment before the sound was heard he was shocked because he remembered the words he had heard before, and the words that he had heard. What happened? But now I had to go into this forest to look for something. I think you can't tell me why, but I can tell you that was not the case. A couple of years ago, I had found a forest that had some sort of hidden tree. This tree had a",120,0.01694915254237288,0.575,4
+S32,finetuned,top_k_50,P4,FUNDEVOGEL,1043,25,"There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming"," of booms singing along, and there he saw a small tree, and the young girl standing about to fall. She sprang to life in her sleep by the sound of the horn, and cried, ‘You can’t wait until I am old enough to be king until you wake up.’ But now she had to run about her steps, and found a man standing in the forest with a giant ring, and suddenly he saw a roaring dragon, and when he drew close he had a pair of eyes. His eyes were wide open, and soon the giant flew away; so","There was once a forester who went into the forest to hunt, and as he entered it he heard a sound of screaming of booms singing along, and there he saw a small tree, and the young girl standing about to fall. She sprang to life in her sleep by the sound of the horn, and cried, ‘You can’t wait until I am old enough to be king until you wake up.’ But now she had to run about her steps, and found a man standing in the forest with a giant ring, and suddenly he saw a roaring dragon, and when he drew close he had a pair of eyes. His eyes were wide open, and soon the giant flew away; so",120,0.00847457627118644,0.65,4
+S33,base,greedy,P5,THE FOX AND THE HORSE,1050,25,A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work;, and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work;,A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work; and he was now grown too old to work;,120,0.9152542372881356,0.08333333333333333,3
+S34,finetuned,greedy,P5,THE FOX AND THE HORSE,1050,25,A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work;," and when he was old enough to be able to get his wife out of the house, he went to the tailor and asked if he could help him. ‘Yes,’ said the tailor, ‘and I will give you a little piece of bread.’ ‘Yes,’ said the tailor, ‘but I will give you a little piece of bread.’ ‘Yes,’ said the tailor, ‘but I will give you a little piece of bread.’ ‘Yes,’ said the tailor, ‘but I","A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work; and when he was old enough to be able to get his wife out of the house, he went to the tailor and asked if he could help him. ‘Yes,’ said the tailor, ‘and I will give you a little piece of bread.’ ‘Yes,’ said the tailor, ‘but I will give you a little piece of bread.’ ‘Yes,’ said the tailor, ‘but I will give you a little piece of bread.’ ‘Yes,’ said the tailor, ‘but I",120,0.5,0.3416666666666667,6
+S35,base,top_p_0.7,P5,THE FOX AND THE HORSE,1051,25,A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work;, and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good,A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good; and he was not so much for his own good,120,0.9067796610169492,0.09166666666666666,3
+S36,finetuned,top_p_0.7,P5,THE FOX AND THE HORSE,1051,25,A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work;," and he was not ready to go out to the fields, and the peasants would not let him out; and when he came to the fields, the peasant said, ‘If you have a horse, I will go into the fields and do what I am told you cannot.’ And the peasant said, ‘If you have a horse, I will go into the fields and do what I am told you cannot.’ The peasant asked, ‘What does that mean?’ The peasant answered, ‘I have a horse that is a little bit old, and will","A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work; and he was not ready to go out to the fields, and the peasants would not let him out; and when he came to the fields, the peasant said, ‘If you have a horse, I will go into the fields and do what I am told you cannot.’ And the peasant said, ‘If you have a horse, I will go into the fields and do what I am told you cannot.’ The peasant asked, ‘What does that mean?’ The peasant answered, ‘I have a horse that is a little bit old, and will",120,0.288135593220339,0.43333333333333335,6
+S37,base,top_p_1.0,P5,THE FOX AND THE HORSE,1052,25,A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work;," and when his touch as he was played to him was now hard to carry out.
+
+He was a skilled dog.
+The birds looked sharper than their horn and sharpened his ears as he knew he was not a good donkey. He resembled a sheep with a long tail, with shaggy fur and wrinkled head. He looked like a brute. But the ones who were glancing out from the next stop; looking like a bad beast.
+He was a very good donkey.
+He was the kind of man that seemed to have gained even more attention in its natural form","A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work; and when his touch as he was played to him was now hard to carry out.
+
+He was a skilled dog.
+The birds looked sharper than their horn and sharpened his ears as he knew he was not a good donkey. He resembled a sheep with a long tail, with shaggy fur and wrinkled head. He looked like a brute. But the ones who were glancing out from the next stop; looking like a bad beast.
+He was a very good donkey.
+He was the kind of man that seemed to have gained even more attention in its natural form",120,0.0423728813559322,0.6666666666666666,3
+S38,finetuned,top_p_1.0,P5,THE FOX AND THE HORSE,1052,25,A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work;," and when the tailor was wither, the horse went away from his master; and it happened to be a very sad day. Now that he had grown up, and had very little money to spare, he was willing to go out with his wife to his poor home. When the old man began to go to his wife, he called to his wife, and said, ‘Come on,’ said he; ‘I have two old horses, one that will fetch us up from the cellar. I am sure you will understand that if you take my time to think of anything,","A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work; and when the tailor was wither, the horse went away from his master; and it happened to be a very sad day. Now that he had grown up, and had very little money to spare, he was willing to go out with his wife to his poor home. When the old man began to go to his wife, he called to his wife, and said, ‘Come on,’ said he; ‘I have two old horses, one that will fetch us up from the cellar. I am sure you will understand that if you take my time to think of anything,",120,0.01694915254237288,0.6083333333333333,4
+S39,base,top_k_50,P5,THE FOX AND THE HORSE,1053,25,A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work;," he is now ten years old. He is about to die; we have passed him away; he will be buried now without any more hope; he is a stranger unto me and my husband, and who have taken a great care to help him.”","A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work; he is now ten years old. He is about to die; we have passed him away; he will be buried now without any more hope; he is a stranger unto me and my husband, and who have taken a great care to help him.”",52,0.0,0.75,3
+S40,finetuned,top_k_50,P5,THE FOX AND THE HORSE,1053,25,A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work;," so it was impossible to learn more about the horse, and could not use his wealth to keep it from being sold. When he set out in he came into the forest and found such a clever child who had taken a great deal of care for him, who became very fond of him. About a month before the princess arrived at the very house of the huntsmen, a peasant who was a young man, and told his father that he belonged to a great prince and nobleman, who had his hair cut short and his skin cut with the same skill as his cousin. But when the peasant answered","A farmer had a horse that had been an excellent faithful servant to him: but he was now grown too old to work; so it was impossible to learn more about the horse, and could not use his wealth to keep it from being sold. When he set out in he came into the forest and found such a clever child who had taken a great deal of care for him, who became very fond of him. About a month before the princess arrived at the very house of the huntsmen, a peasant who was a young man, and told his father that he belonged to a great prince and nobleman, who had his hair cut short and his skin cut with the same skill as his cousin. But when the peasant answered",120,0.0,0.65,4
+S41,base,greedy,P6,HANS IN LUCK,1060,25,Some men are born to good luck: all they do or try to do comes right--all that falls to them is so," much more than a simple one.
+
+
+
+But the problem is that the problem is not just about the luck of the men, it's about the fact that they are not the only ones who are born to good luck.
+The problem is that the men who are born to good luck are not the only ones who are born to good luck.
+The problem is that the men who are born to good luck are not the only ones who are born to good luck.
+The problem is that the men who are born to good luck are not the only ones who are born to good","Some men are born to good luck: all they do or try to do comes right--all that falls to them is so much more than a simple one.
+
+
+
+But the problem is that the problem is not just about the luck of the men, it's about the fact that they are not the only ones who are born to good luck.
+The problem is that the men who are born to good luck are not the only ones who are born to good luck.
+The problem is that the men who are born to good luck are not the only ones who are born to good luck.
+The problem is that the men who are born to good luck are not the only ones who are born to good",120,0.559322033898305,0.26666666666666666,4
+S42,finetuned,greedy,P6,HANS IN LUCK,1060,25,Some men are born to good luck: all they do or try to do comes right--all that falls to them is so," much ado about nothing.’ The king’s wife, however, was very much frightened, and said: ‘I will not let you go,’ and the king’s wife, however, was very much frightened, and said: ‘I will not let you go,’ and the king’s wife, however, was very much frightened, and said: ‘I will not let you go,’ and the king’s wife, however, was very much frightened, and said: ‘I will not let you go,","Some men are born to good luck: all they do or try to do comes right--all that falls to them is so much ado about nothing.’ The king’s wife, however, was very much frightened, and said: ‘I will not let you go,’ and the king’s wife, however, was very much frightened, and said: ‘I will not let you go,’ and the king’s wife, however, was very much frightened, and said: ‘I will not let you go,’ and the king’s wife, however, was very much frightened, and said: ‘I will not let you go,",120,0.6864406779661016,0.23333333333333334,4
+S43,base,top_p_0.7,P6,HANS IN LUCK,1061,25,Some men are born to good luck: all they do or try to do comes right--all that falls to them is so," much better than the best.
+
+
+
+Some women work hard to make the right decisions. Some women do it better than others.
+And some men do it better than others.
+The moral cost of choosing not to live is that the consequences of having a better life will be less than the ones that are more likely to be worse off than the ones that are more likely to be worse off than the ones that are more likely to be worse off than the ones that are more likely to be worse off than the ones that are more likely to be worse off than the ones that are more","Some men are born to good luck: all they do or try to do comes right--all that falls to them is so much better than the best.
+
+
+
+Some women work hard to make the right decisions. Some women do it better than others.
+And some men do it better than others.
+The moral cost of choosing not to live is that the consequences of having a better life will be less than the ones that are more likely to be worse off than the ones that are more likely to be worse off than the ones that are more likely to be worse off than the ones that are more likely to be worse off than the ones that are more likely to be worse off than the ones that are more",120,0.4576271186440678,0.36666666666666664,4
+S44,finetuned,top_p_0.7,P6,HANS IN LUCK,1061,25,Some men are born to good luck: all they do or try to do comes right--all that falls to them is so," much ado about nothing.’ And the father said, ‘Hither, my son, my daughter, for I will soon be dead.’ So the eldest son went to the inn, and said: ‘Hither, my daughter, I will soon be dead.’ The mother said: ‘I will never let her go.’ Then the father said: ‘It is a pity that it is so difficult for her to be alive.’ The father said: ‘I am afraid that the daughter of the emperor will die.’ The","Some men are born to good luck: all they do or try to do comes right--all that falls to them is so much ado about nothing.’ And the father said, ‘Hither, my son, my daughter, for I will soon be dead.’ So the eldest son went to the inn, and said: ‘Hither, my daughter, I will soon be dead.’ The mother said: ‘I will never let her go.’ Then the father said: ‘It is a pity that it is so difficult for her to be alive.’ The father said: ‘I am afraid that the daughter of the emperor will die.’ The",120,0.2288135593220339,0.45,4
+S45,base,top_p_1.0,P6,HANS IN LUCK,1062,25,Some men are born to good luck: all they do or try to do comes right--all that falls to them is so,-called miracle services for people who can't afford to rely on such services.,Some men are born to good luck: all they do or try to do comes right--all that falls to them is so-called miracle services for people who can't afford to rely on such services.,16,0.0,0.9375,2
+S46,finetuned,top_p_1.0,P6,HANS IN LUCK,1062,25,Some men are born to good luck: all they do or try to do comes right--all that falls to them is so," much over-indulgence that it is forgotten about.’ But no one, in spite of a long string of great misfortune, seems to believe that, and so, as they are so fond of toils, they are forced to work by it.’ Then he hunts them, and goes to the dogs to wash them. ‘Prayer not me,’ said the shepherd, ‘we want to give them the little rest.’ Then he told them to drop them to the ground, and after a while they came to a sad spot; but in","Some men are born to good luck: all they do or try to do comes right--all that falls to them is so much over-indulgence that it is forgotten about.’ But no one, in spite of a long string of great misfortune, seems to believe that, and so, as they are so fond of toils, they are forced to work by it.’ Then he hunts them, and goes to the dogs to wash them. ‘Prayer not me,’ said the shepherd, ‘we want to give them the little rest.’ Then he told them to drop them to the ground, and after a while they came to a sad spot; but in",120,0.03389830508474576,0.5916666666666667,4
+S47,base,top_k_50,P6,HANS IN LUCK,1063,25,Some men are born to good luck: all they do or try to do comes right--all that falls to them is so," much more of a social reward than life.
+
+
+If you‼ don‼ believe in a man as a man, you need to start out by making a fundamental discovery. The only way to overcome a man‼ is by reading the above story: He loves sex, gets his own way of life, uses some drugs, takes drugs, has a wife, and is a great boyfriend for a long time. If you can beat an abusive woman off the court, you can learn to get some love from her, even if her husband hasn't been really strong over time.
+","Some men are born to good luck: all they do or try to do comes right--all that falls to them is so much more of a social reward than life.
+
+
+If you‼ don‼ believe in a man as a man, you need to start out by making a fundamental discovery. The only way to overcome a man‼ is by reading the above story: He loves sex, gets his own way of life, uses some drugs, takes drugs, has a wife, and is a great boyfriend for a long time. If you can beat an abusive woman off the court, you can learn to get some love from her, even if her husband hasn't been really strong over time.
+",120,0.0,0.65,4
+S48,finetuned,top_k_50,P6,HANS IN LUCK,1063,25,Some men are born to good luck: all they do or try to do comes right--all that falls to them is so," much mischief that they shudder together.’ Then he cried: ‘Happening, children! Shall we stop at the door here? The door will be opened to you at once; in one corner you lie in the corner and run backwards to the next door. Go, little boy.’ The king stood close by him. He called them out, and all the men began to wretch together; but then when the door was opened another of them came together, and said: ‘Whither we have here! Take the old man's wife who is standing, and marry","Some men are born to good luck: all they do or try to do comes right--all that falls to them is so much mischief that they shudder together.’ Then he cried: ‘Happening, children! Shall we stop at the door here? The door will be opened to you at once; in one corner you lie in the corner and run backwards to the next door. Go, little boy.’ The king stood close by him. He called them out, and all the men began to wretch together; but then when the door was opened another of them came together, and said: ‘Whither we have here! Take the old man's wife who is standing, and marry",120,0.01694915254237288,0.6833333333333333,4
+S49,base,greedy,P7,1. HOW THEY WENT TO THE MOUNTAINS TO EAT NUTS,1070,25,"‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supp",osedly because of the fact that the food is so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it�,"‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supposedly because of the fact that the food is so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it’s so good that it�",120,0.8559322033898306,0.125,3
+S50,finetuned,greedy,P7,1. HOW THEY WENT TO THE MOUNTAINS TO EAT NUTS,1070,25,"‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supp","ose you will be able to eat them.’ ‘I will,’ said the wife, ‘but I will not eat them.’ ‘I will,’ said the wife, ‘I will eat them.’ ‘I will,’ said the wife, ‘but I will not eat them.’ ‘I will,’ said the wife, ‘but I will not eat them.’ ‘I will,’ said the wife, ‘but I will not eat them.’ �","‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘suppose you will be able to eat them.’ ‘I will,’ said the wife, ‘but I will not eat them.’ ‘I will,’ said the wife, ‘I will eat them.’ ‘I will,’ said the wife, ‘but I will not eat them.’ ‘I will,’ said the wife, ‘but I will not eat them.’ ‘I will,’ said the wife, ‘but I will not eat them.’ �",120,0.7457627118644068,0.175,5
+S51,base,top_p_0.7,P7,1. HOW THEY WENT TO THE MOUNTAINS TO EAT NUTS,1071,25,"‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supp","osedly a snack that's good for eating, and that’s good for having a cup of tea.’
+
+
+The Post reported that Chanticleer, who is currently working on a new project, is ""working on a new, more modern version of the meal that will include a cup of tea, a cup of tea, and a cup of tea with a cup of tea.""
+Called the ‘Oatmeal Cup’, the cup is the kind of cereal that’s served in a small bowl, which is made from a cup of rice","‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supposedly a snack that's good for eating, and that’s good for having a cup of tea.’
+
+
+The Post reported that Chanticleer, who is currently working on a new project, is ""working on a new, more modern version of the meal that will include a cup of tea, a cup of tea, and a cup of tea with a cup of tea.""
+Called the ‘Oatmeal Cup’, the cup is the kind of cereal that’s served in a small bowl, which is made from a cup of rice",120,0.11016949152542373,0.5166666666666667,2
+S52,finetuned,top_p_0.7,P7,1. HOW THEY WENT TO THE MOUNTAINS TO EAT NUTS,1071,25,"‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supp","ly and sell here, and I will not wait for them to come and fetch the nuts.’ ‘No,’ said the cook, ‘they will sell you, and I will not wait for them to come.’ ‘The nuts are quite ripe now,’ said the wife, ‘and I will not wait for them to come and fetch the nuts.’ ‘No,’ said the cook, ‘they will sell you, and I will not wait for them to come and fetch the nuts.’ ‘No,","‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supply and sell here, and I will not wait for them to come and fetch the nuts.’ ‘No,’ said the cook, ‘they will sell you, and I will not wait for them to come.’ ‘The nuts are quite ripe now,’ said the wife, ‘and I will not wait for them to come and fetch the nuts.’ ‘No,’ said the cook, ‘they will sell you, and I will not wait for them to come and fetch the nuts.’ ‘No,",120,0.5508474576271186,0.275,5
+S53,base,top_p_1.0,P7,1. HOW THEY WENT TO THE MOUNTAINS TO EAT NUTS,1072,25,"‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supp","ly this beer. When ‘the world’s best food blogger gave her his partial verdict, ‘it looked really good.’
+
+
+
+The taffle that makes ‘chino nuts’ can change the way life for users, and an even bigger question is whether the practice of feeding chocolate to children results in bad taste.
+Last year’s Vicky Vineidos 12 were rated 5.0 out of 5 for ‘stuff’ — all things bad for a baby who was being attacked by a small swarm of hungry humans.","‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supply this beer. When ‘the world’s best food blogger gave her his partial verdict, ‘it looked really good.’
+
+
+
+The taffle that makes ‘chino nuts’ can change the way life for users, and an even bigger question is whether the practice of feeding chocolate to children results in bad taste.
+Last year’s Vicky Vineidos 12 were rated 5.0 out of 5 for ‘stuff’ — all things bad for a baby who was being attacked by a small swarm of hungry humans.",119,0.017094017094017096,0.7310924369747899,3
+S54,finetuned,top_p_1.0,P7,1. HOW THEY WENT TO THE MOUNTAINS TO EAT NUTS,1072,25,"‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supp","ly them up, they will get a pair of boots to cook.’ And his wife saw this and vowed to keep the lock in her mouth till the bread came out. But he went on, till he came to her with his legs bound together, and when she opened her eyes there seemed to be a light coming over her, and as she took her clothes off, she cried, ‘Thou hair off the dishes,’ so that he was rushed and hurt. He took the boots again, and he cut off the hair. Then he cut off the tongue; and said","‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supply them up, they will get a pair of boots to cook.’ And his wife saw this and vowed to keep the lock in her mouth till the bread came out. But he went on, till he came to her with his legs bound together, and when she opened her eyes there seemed to be a light coming over her, and as she took her clothes off, she cried, ‘Thou hair off the dishes,’ so that he was rushed and hurt. He took the boots again, and he cut off the hair. Then he cut off the tongue; and said",120,0.01694915254237288,0.6166666666666667,6
+S55,base,top_k_50,P7,1. HOW THEY WENT TO THE MOUNTAINS TO EAT NUTS,1073,25,"‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supp",osed for now.,"‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supposed for now.",4,0.0,1.0,2
+S56,finetuned,top_k_50,P7,1. HOW THEY WENT TO THE MOUNTAINS TO EAT NUTS,1073,25,"‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supp","osedly I have something to be had for it, and will now be ready to be eaten.’ And they ate the nuts for the rest of their lives; but the whole day came the same day, and the woman who lived there sat up alone at the table, eating, with little and nothing to eat in it; and when she had fallen asleep she did not let it be eaten, though, and it came flying away into the air with the full force of the wind. Then the fox fell on the fire and saw two of the nuts strewn upon his head, which seemed","‘The nuts are quite ripe now,’ said Chanticleer to his wife Partlet, ‘supposedly I have something to be had for it, and will now be ready to be eaten.’ And they ate the nuts for the rest of their lives; but the whole day came the same day, and the woman who lived there sat up alone at the table, eating, with little and nothing to eat in it; and when she had fallen asleep she did not let it be eaten, though, and it came flying away into the air with the full force of the wind. Then the fox fell on the fire and saw two of the nuts strewn upon his head, which seemed",120,0.0,0.65,5
