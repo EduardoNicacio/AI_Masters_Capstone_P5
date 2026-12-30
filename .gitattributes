@@ -1,0 +1,8 @@
+# Word documents and PDFs are binary; keep their bytes untouched.
+*.docx binary
+*.pdf binary
+
+# The Project Gutenberg text must be stored and retrieved byte-for-byte, with
+# its own line endings (CRLF) and with no end-of-line conversion on checkout.
+*.txt -text
+*.sha256 -text
